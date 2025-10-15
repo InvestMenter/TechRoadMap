@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology Initiative Roadmap (2025-2028)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; background-color: #f8f9fa; }
+        .font-headline { font-family: 'Montserrat', sans-serif; font-weight: 700; }
+        .font-subline { font-family: 'Montserrat', sans-serif; font-weight: 500; }
+        .brand-gold { color: #D6B160; }
+        .bg-brand-gold { background-color: #D6B160; }
+        .border-brand-gold { border-color: #D6B160; }
+        .nav-link.active { color: #D6B160; border-bottom: 2px solid #D6B160; }
+        html { scroll-behavior: smooth; }
+        section { scroll-margin-top: 80px; }
+        .chart-container { position: relative; width: 100%; max-width: 450px; margin-left: auto; margin-right: auto; height: 350px; max-height: 400px; }
+        .gantt-highlight { background-color: #fef3c7 !important; }
+        .project-card-highlight { transform: scale(1.03); box-shadow: 0 10px 15px -3px rgba(214, 177, 96, 0.3), 0 4px 6px -2px rgba(214, 177, 96, 0.2); }
+        .gantt-bar { transition: all 0.2s ease-in-out; }
+        .org-card { border: 1px solid #e2e8f0; background-color: white; padding: 1rem; border-radius: 0.5rem; text-align: center; box-shadow: 0 1px 3px 0 rgba(0,0,0,0.1); }
+        .org-card .name { font-weight: 700; font-size: 1.125rem; }
+        .org-card .title { font-size: 0.875rem; color: #4a5568; }
+        .org-connector { border-left: 2px solid #cbd5e0; border-right: 2px solid #cbd5e0; border-top: 2px solid #cbd5e0; height: 20px; }
+        .org-connector-down { border-left: 2px solid #cbd5e0; width: 2px; height: 20px; margin: auto; }
+        .detailed-org-card { background-color: white; border-radius: 8px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); padding: 1.5rem; border-top: 4px solid #D6B160; text-align: left; }
+        .resp-list { list-style-position: inside; font-size: 0.875rem; color: #4a5568; margin-top: 0.75rem; }
+        .sw-tag { display: inline-block; background-color: #e2e8f0; color: #4a5568; padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.75rem; font-weight: 500; margin-top: 0.75rem; margin-right: 0.5rem; }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold font-headline"><span class="brand-gold">Tech</span> Roadmap</div>
+            <div class="hidden md:flex space-x-8 font-subline">
+                <a href="#summary" class="nav-link text-gray-600 hover:text-[#D6B160] transition-colors pb-1">Summary</a>
+                <a href="#roadmap" class="nav-link text-gray-600 hover:text-[#D6B160] transition-colors pb-1">Roadmap</a>
+                <a href="#projects" class="nav-link text-gray-600 hover:text-[#D6B160] transition-colors pb-1">Projects</a>
+                <a href="#milestones" class="nav-link text-gray-600 hover:text-[#D6B160] transition-colors pb-1">Milestones</a>
+                <a href="#resources" class="nav-link text-gray-600 hover:text-[#D6B160] transition-colors pb-1">Resources</a>
+                <a href="#org" class="nav-link text-gray-600 hover:text-[#D6B160] transition-colors pb-1">Organization</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <section id="summary" class="mb-20">
+            <div class="text-center max-w-4xl mx-auto">
+                <h1 class="text-4xl md:text-5xl font-headline font-bold mb-4">Executive Summary</h1>
+                <p class="text-lg text-gray-600">This dashboard outlines our comprehensive technology roadmap for 2025-2028. The plan is designed to enhance operational efficiency, create new revenue streams, and establish a significant competitive advantage through strategic initiatives in CRM, Investor Services, and Automation. Explore the sections below to understand our vision, timeline, project goals, and resource allocation.</p>
+            </div>
+            <div class="mt-12 p-8 bg-white rounded-lg shadow-xl">
+                <h2 class="text-2xl font-bold font-headline text-center mb-6">Mission & Vision of the Tech Team</h2>
+                <div class="grid md:grid-cols-2 gap-8 text-center">
+                    <div>
+                        <h3 class="text-xl font-bold brand-gold mb-2">Our Mission</h3>
+                        <p class="text-gray-600">To be a strategic partner to the business by designing, building, and maintaining a robust, scalable, and intelligent technology ecosystem that automates processes and empowers our users with data-driven insights.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold brand-gold mb-2">Our Vision</h3>
+                        <p class="text-gray-600">To build a world-class technology platform that drives innovation and creates new opportunities for growth, making technology the core engine of our competitive advantage and market leadership.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="roadmap" class="mb-20">
+            <h2 class="text-4xl font-headline font-bold text-center mb-4">Project Roadmap</h2>
+            <p class="text-center text-gray-600 max-w-3xl mx-auto mb-10">A detailed timeline of all major initiatives from 2025 to 2028. Hover over any project bar to highlight its details in the Project Hub below.</p>
+            <div id="gantt-chart-container" class="bg-white p-6 rounded-lg shadow-xl overflow-x-auto">
+            </div>
+        </section>
+
+        <section id="projects" class="mb-20">
+            <h2 class="text-4xl font-headline font-bold text-center mb-4">Project Hub</h2>
+            <p class="text-center text-gray-600 max-w-3xl mx-auto mb-8">Here you can find detailed information on each project. Use the filters to narrow down the initiatives by their target completion year or current status.</p>
+            <div class="flex justify-center flex-wrap gap-2 mb-8" id="project-filters">
+                <button data-filter="all" class="filter-btn bg-brand-gold text-white px-4 py-2 rounded-md transition-colors">All</button>
+                <button data-filter="2025" class="filter-btn bg-white text-gray-700 px-4 py-2 rounded-md border hover:bg-gray-100 transition-colors">2025</button>
+                <button data-filter="2026" class="filter-btn bg-white text-gray-700 px-4 py-2 rounded-md border hover:bg-gray-100 transition-colors">2026</button>
+                <button data-filter="2027" class="filter-btn bg-white text-gray-700 px-4 py-2 rounded-md border hover:bg-gray-100 transition-colors">2027</button>
+                <button data-filter="2028" class="filter-btn bg-white text-gray-700 px-4 py-2 rounded-md border hover:bg-gray-100 transition-colors">2028</button>
+                <button data-filter="ongoing" class="filter-btn bg-white text-gray-700 px-4 py-2 rounded-md border hover:bg-gray-100 transition-colors">Ongoing</button>
+            </div>
+            <div id="project-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            </div>
+        </section>
+
+        <section id="milestones" class="mb-20">
+            <h2 class="text-4xl font-headline font-bold text-center mb-4">Project Milestones</h2>
+            <p class="text-center text-gray-600 max-w-3xl mx-auto mb-8">Select a project to view its detailed milestones, key deliverables, timeline, and budget allocation.</p>
+            
+            <div class="bg-white p-6 rounded-lg shadow-xl max-w-6xl mx-auto">
+                <div class="mb-6">
+                    <label for="project-selector" class="block text-sm font-bold text-gray-700 mb-2">Select Project:</label>
+                    <select id="project-selector" class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-brand-gold focus:outline-none text-base">
+                        <option value="">-- Choose a Project --</option>
+                        <option value="vector-db">Investmenter AI - Vector Database</option>
+                        <option value="superapp">Superapp for Investors</option>
+                        <option value="ai-in-superapp">Investmenter AI in Superapp</option>
+                        <option value="hr-tool">HR Tool App</option>
+                        <option value="move-crm">Move Corporate Service to CRM</option>
+                        <option value="whatsapp-blocks">Database Whatsapp Text Blocks</option>
+                        <option value="ongoing-maintenance">Ongoing Tools & Maintenance</option>
+                        <option value="crm-steroids">CRM fully on Steroids</option>
+                        <option value="corp-workflows">Corporate Service Workflows</option>
+                        <option value="airbnb-tool">Airbnb Backend Tool</option>
+                        <option value="develop-crm">Develop own CRM</option>
+                    </select>
+                </div>
+                
+                <div id="milestone-content" class="hidden">
+                    <div class="border-t-4 border-brand-gold pt-6">
+                        <div class="grid md:grid-cols-3 gap-4 mb-6">
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <div class="text-sm text-gray-600 font-semibold">Project Name</div>
+                                <div class="text-lg font-bold brand-gold" id="milestone-project-name"></div>
+                            </div>
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <div class="text-sm text-gray-600 font-semibold">Person in Charge</div>
+                                <div class="text-lg font-bold" id="milestone-pic"></div>
+                            </div>
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <div class="text-sm text-gray-600 font-semibold">Total Budget</div>
+                                <div class="text-lg font-bold text-green-600" id="milestone-budget"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-gradient-to-r from-amber-50 to-yellow-50 p-6 rounded-lg mb-6 border-l-4 border-brand-gold">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <h4 class="text-sm font-bold text-gray-600 uppercase mb-2">Mission</h4>
+                                    <p class="text-gray-800" id="milestone-mission"></p>
+                                </div>
+                                <div>
+                                    <h4 class="text-sm font-bold text-gray-600 uppercase mb-2">Vision</h4>
+                                    <p class="text-gray-800" id="milestone-vision"></p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="overflow-x-auto">
+                            <table class="w-full border-collapse" id="milestone-table">
+                                <thead>
+                                    <tr class="bg-brand-gold text-white">
+                                        <th class="border border-gray-300 px-4 py-3 text-left font-bold">#</th>
+                                        <th class="border border-gray-300 px-4 py-3 text-left font-bold">Phase</th>
+                                        <th class="border border-gray-300 px-4 py-3 text-left font-bold">Key Deliverables</th>
+                                        <th class="border border-gray-300 px-4 py-3 text-left font-bold">Project Source</th>
+                                        <th class="border border-gray-300 px-4 py-3 text-left font-bold">Timeline</th>
+                                        <th class="border border-gray-300 px-4 py-3 text-left font-bold">Budget</th>
+                                        <th class="border border-gray-300 px-4 py-3 text-left font-bold">Actual Expense</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="milestone-table-body">
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="milestone-placeholder" class="text-center py-12 text-gray-500">
+                    <svg class="mx-auto h-16 w-16 text-gray-400 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                    </svg>
+                    <p class="text-lg">Select a project to view its milestones</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="resources" class="mb-20">
+            <h2 class="text-4xl font-headline font-bold text-center mb-4">Resource & Financial Plan</h2>
+             <p class="text-center text-gray-600 max-w-3xl mx-auto mb-12">This section provides a high-level overview of the estimated manpower requirements and budget distribution. The model is based on agile development pods, with costs and ROI measured against strategic goals.</p>
+             <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="bg-white p-6 rounded-lg shadow-xl">
+                    <h3 class="text-2xl font-bold text-center mb-4">Estimated Manpower (Pods)</h3>
+                    <div class="chart-container mx-auto">
+                        <canvas id="manpowerChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-xl">
+                    <h3 class="text-2xl font-bold text-center mb-4">Budgeting & ROI</h3>
+                    <div class="text-gray-600 space-y-4 p-4">
+                        <p><strong class="brand-gold">Budget Model:</strong> Costs are estimated based on a "pod" structure, with an average annual cost of ~$900k per pod.</p>
+                        <div>
+                            <p class="font-bold brand-gold">2026 Focus:</p>
+                            <ul class="list-disc list-inside text-sm">
+                                <li><strong>Manpower:</strong> Peak requirement of ~5.5 Pods.</li>
+                                <li><strong>Budget:</strong> Estimated annual budget of ~$4.95M.</li>
+                            </ul>
+                        </div>
+                        <p><strong class="brand-gold">Return on Investment (ROI):</strong> Measured through efficiency gains (cost savings), new revenue generation, and long-term strategic value (proprietary tech).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="org" class="mb-12">
+            <h2 class="text-4xl font-headline font-bold text-center mb-10">Organizational Structure</h2>
+            <div class="bg-white p-8 rounded-lg shadow-xl max-w-7xl mx-auto">
+                
+                <div class="text-center mb-8">
+                     <div class="inline-block">
+                        <div class="detailed-org-card w-80 text-center">
+                            <div class="name text-2xl">Joana</div>
+                            <div class="title font-subline text-base">Business Analyst / Team Lead</div>
+                            <ul class="resp-list text-left">
+                                <li>&#x25CF; Translates business needs into technical requirements.</li>
+                                <li>&#x25CF; Oversees entire technology project portfolio.</li>
+                                <li>&#x25CF; Financial & Budget Management .</li>
+                                <li>&#x25CF; Manage the Tech Department's budget and spending.</li>
+                                <li>&#x25CF; Oversee all team projects to ensure they are on track and on time.</li>
+                                <li>&#x25CF; Organize training, workshops, and growth opportunities for the team.</li>
+                                <li>&#x25CF; Create and enforce team rules and best practices for better results.</li>
+                                <li>&#x25CF; Handle the process for getting new projects approved by management.</li>
+                            
+                            </ul>
+                            <h4 class="font-bold mt-3">Software Handled:</h4>
+                            <div>
+                                <span class="sw-tag">Pandadocs</span>
+                                <span class="sw-tag">Powerbi</span>
+                                <span class="sw-tag">ELOPAGE</span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex justify-center mb-4">
+                    <div class="org-connector-down h-8"></div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-x-12 gap-y-8">
+                    
+                    <div class="flex flex-col items-center">
+                        <div class="detailed-org-card w-full">
+                            <div class="name">Shahmir</div>
+                            <div class="title font-subline">Lead, Software & Automation</div>
+                            <h4 class="font-bold mt-3">Responsibilities:</h4>
+                            <ul class="resp-list">
+                                <li>&#x25CF; Lead architect for all software development.</li>
+                                <li>&#x25CF; Manages development pods and resources.</li>
+                                 <li>&#x25CF; Internal & External Software support.</li>
+                                <li>&#x25CF; Oversees automation and workflow implementation.</li>
+                            </ul>
+                            <h4 class="font-bold mt-3">Software Handled:</h4>
+                            <div>
+                                <span class="sw-tag">Close CRM</span>
+                                <span class="sw-tag">Notion</span>
+                                <span class="sw-tag">Monday</span>
+                                <span class="sw-tag">N8N</span>
+                                <span class="sw-tag">Slack</span>
+                                <span class="sw-tag">Zapier</span>
+                            </div>
+                        </div>
+                        <div class="org-connector-down"></div>
+                        <div class="grid grid-cols-2 gap-4 w-full">
+                            <div class="detailed-org-card">
+                                <div class="name">Hassan</div>
+                                <div class="title">Automation Specialist</div>
+                                <ul class="resp-list text-xs">
+                                    <li>&#x25CF; Implements workflow automation scripts.</li>
+                                    <li>&#x25CF; Manages integration between platforms.</li>
+                                </ul>
+                            </div>
+                             <div class="detailed-org-card">
+                                <div class="name">Data Analyst</div>
+                                <div class="title">Data Integrity & Support</div>
+                                 <ul class="resp-list text-xs">
+                                    <li>&#x25CF; Ensures data quality in CRM.</li>
+                                    <li>&#x25CF; Supports data migration tasks.</li>
+                                    <li>&#x25CF; Lead Management.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col items-center">
+                        <div class="detailed-org-card w-full">
+                           <div class="name">John</div>
+                           <div class="title font-subline">Head of Social Media & Hardware</div>
+                           <h4 class="font-bold mt-3">Responsibilities:</h4>
+                            <ul class="resp-list">
+                                <li>&#x25CF; Manages all corporate social media channels.</li>
+                                <li>&#x25CF; Oversees company hardware procurement.</li>
+                                <li>&#x25CF; Internal & External Hardware/Software support.</li>
+                                <li>&#x25CF; Coordinates digital content creation.</li>
+                            </ul>
+                            <h4 class="font-bold mt-3">Software Handled:</h4>
+                            <div>
+                                <span class="sw-tag">Social Media Tools</span>
+                            </div>
+                        </div>
+                        <div class="org-connector-down"></div>
+                        <div class="grid grid-cols-2 gap-4 w-full">
+                             <div class="detailed-org-card">
+                                <div class="name">Angelo</div>
+                                <div class="title">Social Media Specialist</div>
+                                <ul class="resp-list text-xs">
+                                    <li>&#x25CF; Manages day-to-day social media posts.</li>
+                                </ul>
+                            </div>
+                             <div class="detailed-org-card">
+                                <div class="name">Michael</div>
+                                <div class="title">Videographer</div>
+                                <ul class="resp-list text-xs">
+                                    <li>&#x25CF; Produces all video content for marketing.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col items-center">
+                        <div class="detailed-org-card w-full">
+                            <div class="name">Project Management</div>
+                            <div class="title font-subline">Project Delivery</div>
+                            <h4 class="font-bold mt-3">Responsibilities:</h4>
+                             <ul class="resp-list">
+                                <li>&#x25CF; Monitors progress and performance of all projects.</li>
+                                <li>&#x25CF; Maintains project documentation and reporting.</li>
+                                <li>&#x25CF; Ensures projects are delivered on time and within scope.</li>
+                            </ul>
+                             <h4 class="font-bold mt-3">Project Handled:</h4>
+                            <div>
+                                <span class="sw-tag">Commission Calculator</span>
+                                <span class="sw-tag">Link Builder</span>
+                                <span class="sw-tag">Leaderboards</span>
+                            </div>
+                        </div>
+                        <div class="org-connector-down"></div>
+                        <div class="detailed-org-card w-full">
+                            <div class="name">Support Supervisor</div>
+                            <div class="title">User Support & Feedback</div>
+                            <ul class="resp-list text-xs">
+                                <li>&#x25CF; Manages end-user support for new tools.</li>
+                                <li>&#x25CF; Gathers user feedback for improvements.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        const milestonesData = {
+            'vector-db': {
+                name: 'Investmenter AI - Vector Database',
+                pic: 'Joana',
+                budget: '15,000 AED',
+                mission: 'To build an intelligent knowledge repository that makes all company information instantly searchable and accessible through AI-powered search capabilities.',
+                vision: 'To create the central brain of our technology ecosystem, enabling instant access to insights and becoming the foundation for all AI-driven features across our platforms.',
+                phases: [
+                    {
+                        title: 'Planning & Research',
+                        deliverables: ['Define AI architecture and data structure', 'Research best vector database solutions', 'Create data schema and taxonomy', 'Document AI capabilities and limitations'],
+                        sources: 'Claude, Gemini, Notion, Technical Documentation',
+                        timeline: 'Sep 2025',
+                        budget: '3,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Database Development',
+                        deliverables: ['Set up vector database infrastructure', 'Integrate Notion as data source', 'Build data ingestion pipeline', 'Implement search algorithms'],
+                        sources: 'Notion API, Vector DB (Pinecone/Weaviate), Claude, Python',
+                        timeline: 'Sep-Oct 2025',
+                        budget: '8,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Testing & Optimization',
+                        deliverables: ['Test search accuracy and speed', 'Optimize query performance', 'User acceptance testing', 'Documentation and training materials'],
+                        sources: 'Testing Framework, Claude, User Feedback Tools',
+                        timeline: 'Oct 2025',
+                        budget: '4,000 AED',
+                        actualExpense: '-'
+                    }
+                ]
+            },
+            'superapp': {
+                name: 'Superapp for Investors',
+                pic: 'Joana',
+                budget: '25,500 AED',
+                mission: 'To create a comprehensive mobile platform that empowers investors with seamless access to their portfolio, real-time insights, and intelligent AI-driven recommendations.',
+                vision: 'To become the go-to digital hub for all investor needs, providing a world-class user experience that drives 70% monthly active engagement and sets new standards in investor relations technology.',
+                phases: [
+                    {
+                        title: 'Planning',
+                        deliverables: ['Define features and user flows', 'Set project goals and KPIs', 'Document mission and vision', 'Identify data sources and integrations'],
+                        sources: 'Claude, Gemini',
+                        timeline: 'Sep 2025',
+                        budget: '500 AED',
+                        actualExpense: '73.4 AED'
+                    },
+                    {
+                        title: 'Development',
+                        deliverables: ['Frontend development (UI/UX)', 'Backend development (API & Database)', 'API integrations', 'Security implementation'],
+                        sources: 'Claude, Gemini, Google Drive, Notion, APIs (News, Bayut, Gemini)',
+                        timeline: 'Oct-Nov 2025',
+                        budget: '5,000 AED',
+                        actualExpense: '367 AED'
+                    },
+                    {
+                        title: 'Finalization of App',
+                        deliverables: ['Get approval from management', 'Implement additional features from feedback', 'Connect to production database', 'Expert developer code review'],
+                        sources: 'Claude, Gemini, Fivver (Expert Developer), MongoDB',
+                        timeline: 'Nov 2025',
+                        budget: '5,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'App Launch',
+                        deliverables: ['Submit to App Store and Google Play', 'Trial with 10 big investors', 'Gather initial feedback', 'Marketing and communications'],
+                        sources: 'Appstore, Google Play Console',
+                        timeline: 'Dec 2025',
+                        budget: '5,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Continuous Improvement',
+                        deliverables: ['Update app based on investor feedback', 'Expert review and optimization', 'Publish updates', 'Trial with additional 50 investors'],
+                        sources: 'Claude, Gemini, Fivver (Expert Developer), MongoDB',
+                        timeline: 'Jan-Feb 2026',
+                        budget: '10,000 AED',
+                        actualExpense: '-'
+                    }
+                ]
+            },
+            'ai-in-superapp': {
+                name: 'Investmenter AI in Superapp',
+                pic: 'Joana',
+                budget: '25,000 AED',
+                mission: 'To integrate cutting-edge AI capabilities into the Superapp, providing investors with intelligent search, personalized recommendations, and contextual insights.',
+                vision: 'To transform the Superapp into an intelligent assistant that understands investor needs and proactively delivers relevant information and insights.',
+                phases: [
+                    {
+                        title: 'Integration Planning',
+                        deliverables: ['Define AI features for Superapp', 'Map AI capabilities to user needs', 'Design integration architecture', 'Create technical specifications'],
+                        sources: 'Claude, Vector DB API, Figma, Technical Docs',
+                        timeline: 'Oct 2025',
+                        budget: '5,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'AI Implementation',
+                        deliverables: ['Integrate vector database with Superapp', 'Build intelligent search interface', 'Implement AI-powered recommendations', 'Add contextual insights feature'],
+                        sources: 'React Native, Vector DB API, Claude API, MongoDB',
+                        timeline: 'Nov 2025',
+                        budget: '15,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Testing & Launch',
+                        deliverables: ['Test AI accuracy and relevance', 'User testing with focus group', 'Fine-tune AI responses', 'Deploy to production'],
+                        sources: 'Testing Tools, User Feedback, Analytics Dashboard',
+                        timeline: 'Dec 2025',
+                        budget: '5,000 AED',
+                        actualExpense: '-'
+                    }
+                ]
+            },
+            'hr-tool': {
+                name: 'HR Tool App',
+                pic: 'John',
+                budget: '30,000 AED',
+                mission: 'To digitize and streamline the entire employee lifecycle, from hiring to offboarding, creating a centralized HR management system.',
+                vision: 'To build a comprehensive HR platform that reduces administrative burden by 80% and provides real-time insights into workforce management.',
+                phases: [
+                    {
+                        title: 'Requirements Gathering',
+                        deliverables: ['Interview HR team for requirements', 'Map employee lifecycle processes', 'Define system features and modules', 'Create wireframes and mockups'],
+                        sources: 'Interviews, Figma, Google Forms, Process Documentation',
+                        timeline: 'Sep 2025',
+                        budget: '5,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Development',
+                        deliverables: ['Build onboarding module', 'Develop employee database', 'Create leave management system', 'Build offboarding workflows', 'Implement document management'],
+                        sources: 'React, Node.js, MongoDB, AWS S3, Authentication APIs',
+                        timeline: 'Oct-Nov 2025',
+                        budget: '18,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Testing & Deployment',
+                        deliverables: ['Internal testing with HR team', 'Fix bugs and optimize', 'Data migration from existing systems', 'Training sessions for HR staff', 'Go-live and support'],
+                        sources: 'Testing Framework, Training Materials, Migration Scripts',
+                        timeline: 'Dec 2025',
+                        budget: '7,000 AED',
+                        actualExpense: '-'
+                    }
+                ]
+            },
+            'move-crm': {
+                name: 'Move Corporate Service to CRM',
+                pic: 'Shahmir',
+                budget: '40,000 AED',
+                mission: 'To successfully migrate all Corporate Service data to a modern CRM system with zero data loss and minimal business disruption.',
+                vision: 'To establish a solid CRM foundation that enables scalable growth and provides 360-degree visibility into all corporate service operations.',
+                phases: [
+                    {
+                        title: 'Data Audit & Mapping',
+                        deliverables: ['Audit current data sources', 'Map data fields to CRM structure', 'Identify data quality issues', 'Create migration plan'],
+                        sources: 'Excel Spreadsheets, Current Database, CRM Documentation, Data Analysis Tools',
+                        timeline: 'Oct 2025',
+                        budget: '8,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Data Preparation',
+                        deliverables: ['Clean and standardize data', 'Resolve duplicates and conflicts', 'Validate data integrity', 'Create backup systems'],
+                        sources: 'Python Scripts, Data Cleaning Tools, Excel, SQL',
+                        timeline: 'Nov 2025',
+                        budget: '12,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Migration & Testing',
+                        deliverables: ['Execute data migration', 'Verify 100% data integrity', 'Test CRM workflows', 'User acceptance testing', 'Documentation and training'],
+                        sources: 'Close CRM, Migration Tools, Testing Scripts, Training Materials',
+                        timeline: 'Dec 2025 - Jan 2026',
+                        budget: '20,000 AED',
+                        actualExpense: '-'
+                    }
+                ]
+            },
+            'whatsapp-blocks': {
+                name: 'Database Whatsapp Text Blocks',
+                pic: 'John',
+                budget: '10,000 AED',
+                mission: 'To create a centralized library of pre-approved communication templates that ensure consistent, compliant, and efficient client messaging.',
+                vision: 'To reduce message composition time by 70% while maintaining professional quality and regulatory compliance across all client communications.',
+                phases: [
+                    {
+                        title: 'Content Creation',
+                        deliverables: ['Compile frequently used messages', 'Create templates for common scenarios', 'Get legal/compliance approval', 'Organize by category and use case'],
+                        sources: 'WhatsApp History, Team Input, Legal Review, Google Docs',
+                        timeline: 'Oct 2025',
+                        budget: '3,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Database Development',
+                        deliverables: ['Build searchable text block database', 'Integrate with CRM platform', 'Create user interface for selection', 'Implement quick-insert functionality'],
+                        sources: 'MongoDB, CRM API, React, Search Engine (Elasticsearch)',
+                        timeline: 'Nov 2025',
+                        budget: '5,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Deployment & Training',
+                        deliverables: ['User testing and refinement', 'Training for sales team', 'Create user guide', 'Monitor adoption and feedback'],
+                        sources: 'User Feedback Tools, Training Videos, Documentation Platform',
+                        timeline: 'Dec 2025',
+                        budget: '2,000 AED',
+                        actualExpense: '-'
+                    }
+                ]
+            },
+            'ongoing-maintenance': {
+                name: 'Ongoing Tools & Maintenance',
+                pic: 'Project Management',
+                budget: '120,000 AED/year',
+                mission: 'To ensure continuous availability, reliability, and improvement of all production tools and systems that power our daily operations.',
+                vision: 'To maintain world-class system uptime (99.9%) while continuously evolving our toolset to meet changing business needs and user expectations.',
+                phases: [
+                    {
+                        title: 'Continuous Monitoring',
+                        deliverables: ['Monitor system uptime (99.9% target)', 'Track performance metrics', 'Identify potential issues', 'Security monitoring'],
+                        sources: 'Monitoring Tools (Datadog/New Relic), Analytics, Security Scanners',
+                        timeline: 'Ongoing',
+                        budget: '40,000 AED/year',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Feature Enhancements',
+                        deliverables: ['Commission Builder improvements', 'UTM Builder updates', 'Leaderboard enhancements', 'User feedback implementation'],
+                        sources: 'GitHub, User Feedback, Claude, Development Environment',
+                        timeline: 'Quarterly releases',
+                        budget: '50,000 AED/year',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Support & Updates',
+                        deliverables: ['Bug fixes and patches', 'User support and training', 'Documentation updates', 'Technology stack updates'],
+                        sources: 'Support Tickets, Slack, Documentation Platform, Version Control',
+                        timeline: 'Ongoing',
+                        budget: '30,000 AED/year',
+                        actualExpense: '-'
+                    }
+                ]
+            },
+            'crm-steroids': {
+                name: 'CRM fully on Steroids',
+                pic: 'Shahmir',
+                budget: '60,000 AED',
+                mission: 'To transform our CRM into a powerful automation engine that handles 80% of routine sales tasks automatically while providing deep analytical insights.',
+                vision: 'To create a CRM system that not only manages customer data but actively drives sales success through intelligent automation and predictive analytics.',
+                phases: [
+                    {
+                        title: 'CRM Enhancement Planning',
+                        deliverables: ['Audit current CRM capabilities', 'Identify automation opportunities', 'Design advanced workflows', 'Create reporting requirements'],
+                        sources: 'Close CRM Analysis, User Interviews, Process Documentation, Analytics Tools',
+                        timeline: 'Jan 2026',
+                        budget: '10,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Automation Development',
+                        deliverables: ['Build automated sales workflows', 'Create intelligent lead scoring', 'Implement automated follow-ups', 'Develop email automation', 'Build notification system'],
+                        sources: 'Close CRM API, Zapier, N8N, Python, Workflow Engine',
+                        timeline: 'Feb-Apr 2026',
+                        budget: '35,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Analytics & Reporting',
+                        deliverables: ['Create comprehensive dashboards', 'Build custom reports', 'Implement predictive analytics', 'Set up real-time monitoring'],
+                        sources: 'PowerBI, CRM API, Analytics Engine, Dashboard Builder',
+                        timeline: 'May-Jun 2026',
+                        budget: '15,000 AED',
+                        actualExpense: '-'
+                    }
+                ]
+            },
+            'corp-workflows': {
+                name: 'Corporate Service Workflows',
+                pic: 'Shahmir',
+                budget: '45,000 AED',
+                mission: 'To digitize and automate all corporate service processes, reducing manual work by 90% and improving service delivery speed and accuracy.',
+                vision: 'To build the most efficient corporate services operation in the industry, where technology handles routine tasks and humans focus on high-value client relationships.',
+                phases: [
+                    {
+                        title: 'Process Documentation',
+                        deliverables: ['Map all corporate service processes', 'Identify pain points and bottlenecks', 'Design automated workflows', 'Define success metrics'],
+                        sources: 'Process Interviews, Flowchart Tools, Google Docs, Notion',
+                        timeline: 'Mar 2026',
+                        budget: '8,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Workflow Development',
+                        deliverables: ['Build client onboarding automation', 'Create document generation system', 'Implement approval workflows', 'Develop tracking and monitoring', 'Build client portal'],
+                        sources: 'N8N, Monday.com, DocuSign, React, Node.js, MongoDB',
+                        timeline: 'Apr-Jun 2026',
+                        budget: '30,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Deployment & Training',
+                        deliverables: ['Test workflows end-to-end', 'Train corporate service team', 'Monitor adoption and efficiency', 'Measure time savings (target: 90%)'],
+                        sources: 'Testing Tools, Training Platform, Analytics Dashboard',
+                        timeline: 'Jun 2026',
+                        budget: '7,000 AED',
+                        actualExpense: '-'
+                    }
+                ]
+            },
+            'airbnb-tool': {
+                name: 'Airbnb Backend Tool',
+                pic: 'Shahmir',
+                budget: '180,000 AED (2026-2028)',
+                mission: 'To build a comprehensive property management system that automates all aspects of short-term rental operations at scale.',
+                vision: 'To become the backbone of a 400+ property operation, enabling profitable scaling while maintaining 5-star guest experiences through intelligent automation.',
+                phases: [
+                    {
+                        title: 'Phase 1: Foundation (50 Apartments)',
+                        deliverables: ['Build core booking system', 'Automate guest communication', 'Create scheduling system', 'Implement payment processing', 'Develop cleaning coordination'],
+                        sources: 'Airbnb API, Booking.com API, Stripe, Twilio, React, Node.js, MongoDB',
+                        timeline: '2026',
+                        budget: '60,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Phase 2: Scaling (200 Apartments)',
+                        deliverables: ['Optimize performance for scale', 'Add advanced analytics', 'Implement dynamic pricing', 'Build maintenance tracking', 'Create owner dashboard'],
+                        sources: 'AWS/Cloud Infrastructure, Analytics Tools, Pricing API, Dashboard Framework',
+                        timeline: '2027',
+                        budget: '60,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Phase 3: Enterprise (400 Apartments)',
+                        deliverables: ['Enterprise-level infrastructure', 'Advanced automation features', 'Multi-property management', 'Financial reporting suite', 'Mobile app development'],
+                        sources: 'Enterprise Infrastructure, React Native, Advanced Analytics, Financial APIs',
+                        timeline: '2028',
+                        budget: '60,000 AED',
+                        actualExpense: '-'
+                    }
+                ]
+            },
+            'develop-crm': {
+                name: 'Develop own CRM',
+                pic: 'Shahmir',
+                budget: '150,000 AED',
+                mission: 'To build a proprietary CRM system tailored to our specific business needs, reducing dependency on third-party tools and licensing costs.',
+                vision: 'To create a best-in-class CRM that becomes our competitive advantage, offering unique features that perfectly match our business processes and can be integrated seamlessly with all our other systems.',
+                phases: [
+                    {
+                        title: 'Architecture & Planning',
+                        deliverables: ['Define CRM requirements and scope', 'Design system architecture', 'Select technology stack', 'Create technical specifications', 'Plan development sprints'],
+                        sources: 'Technical Docs, Architecture Diagrams, Market Research, User Requirements',
+                        timeline: 'Jul-Aug 2026',
+                        budget: '20,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Core Development',
+                        deliverables: ['Build contact management', 'Develop deal pipeline', 'Create activity tracking', 'Implement email integration', 'Build reporting engine', 'Develop mobile responsive UI'],
+                        sources: 'React, Node.js, MongoDB, Redis, AWS, API Integrations, GitHub',
+                        timeline: 'Sep-Nov 2026',
+                        budget: '80,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Advanced Features',
+                        deliverables: ['Implement automation engine', 'Build custom field system', 'Create API for integrations', 'Add advanced analytics', 'Develop role-based permissions'],
+                        sources: 'Workflow Engine, Analytics Framework, API Documentation, Security Tools',
+                        timeline: 'Nov-Dec 2026',
+                        budget: '30,000 AED',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Testing & Migration',
+                        deliverables: ['Comprehensive testing', 'Data migration from current CRM', 'User training program', 'Pilot launch with selected team', 'Full deployment and support'],
+                        sources: 'Testing Framework, Migration Scripts, Training Materials, Support Platform',
+                        timeline: 'Dec 2026',
+                        budget: '20,000 AED',
+                        actualExpense: '-'
+                    }
+                ]
+            }
+        };
+
+        const projectsData = [
+            // Investmenter AI - Vector DB - Q3 2025 - PIC: Joana - GREEN
+            { id: 2, title: 'Investmenter AI - Vector Database', year: '2025', manpower: '1 Specialized AI Pod', pic: 'Joana', goals: 'Create an intelligent, searchable database (Notion) of all company knowledge to serve as the "brain" for the Superapp.', start_year: 2025, start_q: 4, end_year: 2025, end_q: 4, color: 'bg-green-500' },
+            // Superapp for Investors - Q4 2025 - PIC: Joana - GREEN
+            { id: 3, title: 'Superapp for Investors', year: '2025', manpower: '1.5 - 2 Pods', pic: 'Joana', goals: 'Provide a single, secure portal for investors. Achieve 70% monthly active user rate within 6 months of launch.', start_year: 2025, start_q: 4, end_year: 2025, end_q: 4, color: 'bg-green-500' },
+            // Investmenter AI in Superapp - Q4 2025 - PIC: Joana - GREEN
+            { id: 1, title: 'Investmenter AI in Superapp', year: '2025', manpower: 'Shared Pod', pic: 'Joana', goals: 'Integrate the AI Vector DB into the Superapp to provide intelligent search and insights.', start_year: 2025, start_q: 4, end_year: 2025, end_q: 4, color: 'bg-green-500' },
+            // HR Tool App - Q4 2025 - PIC: John - GREEN
+            { id: 8, title: 'HR Tool App', year: '2025', manpower: '0.5 - 1 Pod', pic: 'John', goals: 'Streamline the entire employee lifecycle from onboarding to offboarding, centralizing all HR data and processes.', start_year: 2025, start_q: 4, end_year: 2025, end_q: 4, color: 'bg-green-500' },
+            // Move Corp Service to CRM - Q4 2025 - Q1 2026 - PIC: Shahmir - BLUE
+            { id: 10, title: 'Move Corporate Service to CRM', year: '2026', manpower: '1 Specialist Team', pic: 'Shahmir', goals: 'Successfully migrate all historical and active data to a proper CRM with 100% data integrity.', start_year: 2025, start_q: 4, end_year: 2026, end_q: 1, color: 'bg-blue-500' },
+            // DB Whatsapp Text Blocks - Q4 2025 (Oct-Dec) - PIC: John - GRAY
+            { id: 11, title: 'Database Whatsapp Text Blocks', year: '2025', manpower: 'Platform Pod', pic: 'John', goals: 'Create a library of pre-approved text blocks integrated into the CRM for efficient client communication.', start_year: 2025, start_q: 4, end_year: 2025, end_q: 4, color: 'bg-gray-400' },
+            // Ongoing Tools & Maintenance - Completed/Ongoing - PIC: Project Management Admin - GRAY
+            { id: 9, title: 'Ongoing Tools & Maintenance', year: 'ongoing', manpower: '1 Platform Pod', pic: 'Project Management', goals: 'Ensure uptime and continuously improve tools like Commission Builder Monster, UTM Builder, Leaderboards, etc.', start_year: 2025, start_q: 4, end_year: 2028, end_q: 4, color: 'bg-gray-400' },
+            // CRM fully on Steroids - Q1-Q2 2026 - PIC: Shahmir - PURPLE
+            { id: 4, title: 'CRM fully on Steroids', year: '2026', manpower: '1 Pod', pic: 'Shahmir', goals: 'Centralize client data, automate 80% of sales workflows, and provide comprehensive reporting dashboards.', start_year: 2026, start_q: 1, end_year: 2026, end_q: 2, color: 'bg-purple-500' },
+            // Corp Service Workflows - Q2 2026 - PIC: Shahmir - PURPLE
+            { id: 7, title: 'Corporate Service Workflows', year: '2026', manpower: '1 Pod', pic: 'Shahmir', goals: 'Develop all Workflows and Technical Software for Corporate Service Company, reducing manual processing time by 90%.', start_year: 2026, start_q: 2, end_year: 2026, end_q: 2, color: 'bg-purple-500' },
+            // Airbnb Backend Tool - 2026-2028 (50 apartments in 2026, 200 in 2027, 400 in 2028) - PIC: Shahmir - PURPLE
+            { id: 5, title: 'Airbnb Backend Tool', year: '2026', manpower: '1 Pod (scaling)', pic: 'Shahmir', goals: 'Automate booking and communication for 50 apartments (2026), scaling to 200 (2027) and 400+ by 2028.', start_year: 2026, start_q: 1, end_year: 2028, end_q: 4, color: 'bg-purple-500' },
+            // Develop own CRM - Q3-Q4 2026 - PIC: Shahmir - PURPLE
+            { id: 6, title: 'Develop own CRM', year: '2026', manpower: '1.5 - 2 Pods', pic: 'Shahmir', goals: 'Build a proprietary CRM to reduce licensing costs, own our tech stack, and enable deeper future integrations.', start_year: 2026, start_q: 3, end_year: 2026, end_q: 4, color: 'bg-purple-500' }
+        ];
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const projectGrid = document.getElementById('project-grid');
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const ganttContainer = document.getElementById('gantt-chart-container');
+            
+            const renderProjects = (filter) => {
+                projectGrid.innerHTML = '';
+                const filteredProjects = projectsData.filter(p => {
+                    if (filter === 'all') return true;
+                    if (filter === 'ongoing') return p.year === 'ongoing';
+                    return p.start_year <= parseInt(filter) && p.end_year >= parseInt(filter);
+                });
+
+                filteredProjects.forEach(project => {
+                    const card = document.createElement('div');
+                    card.className = `project-card bg-white p-6 rounded-lg shadow-lg border-l-4 border-brand-gold transition-all duration-200`;
+                    card.id = `project-card-${project.id}`;
+                    card.setAttribute('data-year', project.year);
+                    card.innerHTML = `
+                        <h3 class="text-xl font-bold font-headline mb-2">${project.title}</h3>
+                        <div class="mb-3">
+                            <span class="text-sm font-semibold bg-gray-200 text-gray-700 px-2 py-1 rounded-full">${project.year}</span>
+                            <span class="text-sm font-semibold bg-blue-100 text-blue-800 px-2 py-1 rounded-full ml-2">${project.manpower}</span>
+                            <span class="text-sm font-semibold bg-green-100 text-green-800 px-2 py-1 rounded-full ml-2">PIC: ${project.pic}</span>
+                        </div>
+                        <p class="text-gray-600 text-sm">${project.goals}</p>
+                    `;
+                    projectGrid.appendChild(card);
+                });
+                addInteractionListeners();
+            };
+            
+            const renderGanttChart = () => {
+                const startYear = 2025;
+                const endYear = 2028;
+                const quarters = ['Q1', 'Q2', 'Q3', 'Q4'];
+                let headerHtml = '<div class="sticky top-0 bg-white z-10 grid grid-cols-[280px_120px_repeat(16,minmax(0,1fr))] gap-px text-center font-bold text-sm border-b-2 pb-2">';
+                headerHtml += '<div class="text-left pl-2">Project</div>';
+                headerHtml += '<div class="text-center">PIC</div>';
+
+                for (let year = startYear; year <= endYear; year++) {
+                    headerHtml += `<div class="col-span-4 border-l">${year}</div>`;
+                }
+                headerHtml += '</div>';
+                headerHtml += '<div class="grid grid-cols-[280px_120px_repeat(16,minmax(0,1fr))] gap-px text-center font-bold text-xs text-gray-500 border-b pb-1 pt-2">';
+                headerHtml += '<div></div>';
+                headerHtml += '<div></div>';
+                for (let year = startYear; year <= endYear; year++) {
+                    quarters.forEach(q => headerHtml += `<div>${q}</div>`);
+                }
+                headerHtml += '</div>';
+
+                let projectsHtml = '';
+                // Order matching the visual layout
+                const orderedProjects = [
+                    projectsData.find(p => p.title === 'Investmenter AI - Vector Database'),
+                    projectsData.find(p => p.title === 'Superapp for Investors'),
+                    projectsData.find(p => p.title === 'Investmenter AI in Superapp'),
+                    projectsData.find(p => p.title === 'HR Tool App'),
+                    projectsData.find(p => p.title === 'Move Corporate Service to CRM'),
+                    projectsData.find(p => p.title === 'Database Whatsapp Text Blocks'),
+                    projectsData.find(p => p.title === 'Ongoing Tools & Maintenance'),
+                    projectsData.find(p => p.title === 'CRM fully on Steroids'),
+                    projectsData.find(p => p.title === 'Corporate Service Workflows'),
+                    projectsData.find(p => p.title === 'Airbnb Backend Tool'),
+                    projectsData.find(p => p.title === 'Develop own CRM')
+                ].filter(p => p);
+                
+                orderedProjects.forEach(p => {
+                    // Quarter indices start at 1, so offset calculation is (Year Difference * 4) + Start Quarter
+                    // We add 2 because now we have 2 columns before the timeline (Project + PIC)
+                    const offset = (p.start_year - startYear) * 4 + p.start_q + 2;
+                    // Duration is total quarters: (Year Difference * 4) + (End Quarter - Start Quarter) + 1
+                    const duration = (p.end_year - p.start_year) * 4 + (p.end_q - p.start_q) + 1;
+
+                    projectsHtml += `
+                        <div class="gantt-row grid grid-cols-[280px_120px_repeat(16,minmax(0,1fr))] items-center text-sm py-3 border-b hover:bg-gray-50" data-project-id="${p.id}">
+                            <div class="font-semibold text-left pl-2 pr-3 break-words leading-snug text-sm">${p.title}</div>
+                            <div class="text-center text-xs font-medium text-gray-700 px-2">${p.pic}</div>
+                            <div class="gantt-bar col-start-${offset} col-span-${duration} ${p.color} rounded h-6 flex items-center justify-center text-white text-xs opacity-80 hover:opacity-100"></div>
+                        </div>
+                    `;
+                });
+
+                ganttContainer.innerHTML = `
+                    <div class="min-w-[1200px]">${headerHtml}<div class="relative">${projectsHtml}</div></div>
+                `;
+            };
+
+
+            function addInteractionListeners() {
+                const ganttRows = document.querySelectorAll('.gantt-row');
+                ganttRows.forEach(row => {
+                    const projectId = row.dataset.projectId;
+                    const card = document.getElementById(`project-card-${projectId}`);
+
+                    row.addEventListener('mouseenter', () => {
+                        if (card) {
+                            card.classList.add('project-card-highlight');
+                            row.classList.add('gantt-highlight');
+                        }
+                    });
+                    row.addEventListener('mouseleave', () => {
+                        if (card) {
+                            card.classList.remove('project-card-highlight');
+                            row.classList.remove('gantt-highlight');
+                        }
+                    });
+                });
+
+                const projectCards = document.querySelectorAll('.project-card');
+                 projectCards.forEach(card => {
+                    const cardId = card.id.split('-')[2];
+                    const row = document.querySelector(`.gantt-row[data-project-id='${cardId}']`);
+
+                    card.addEventListener('mouseenter', () => {
+                        if (row) {
+                           row.classList.add('gantt-highlight');
+                           row.querySelector('.gantt-bar').classList.add('scale-105', 'opacity-100');
+                        }
+                    });
+                     card.addEventListener('mouseleave', () => {
+                        if (row) {
+                           row.classList.remove('gantt-highlight');
+                           row.querySelector('.gantt-bar').classList.remove('scale-105', 'opacity-100');
+                        }
+                    });
+                });
+            }
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    filterButtons.forEach(btn => {
+                        btn.classList.remove('bg-brand-gold', 'text-white');
+                        btn.classList.add('bg-white', 'text-gray-700');
+                    });
+                    button.classList.add('bg-brand-gold', 'text-white');
+                    button.classList.remove('bg-white', 'text-gray-700');
+                    renderProjects(button.dataset.filter);
+                });
+            });
+
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('section');
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    if (pageYOffset >= sectionTop - 81) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href').includes(current)) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+
+            const manpowerCtx = document.getElementById('manpowerChart').getContext('2d');
+            new Chart(manpowerCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['2025', '2026', '2027', '2028'],
+                    data: [3, 5.5, 3.5, 3.5],
+                    datasets: [{
+                        label: 'Estimated Active Pods',
+                        data: [3, 5.5, 3.5, 3.5],
+                        backgroundColor: '#D6B160',
+                        borderColor: '#c49d4f',
+                        borderWidth: 1,
+                        borderRadius: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: { beginAtZero: true, max: 6, title: { display: true, text: 'Number of Pods' } }
+                    },
+                    plugins: { legend: { display: false } }
+                }
+            });
+
+            renderGanttChart();
+            renderProjects('all');
+
+            // Milestones functionality
+            const projectSelector = document.getElementById('project-selector');
+            const milestoneContent = document.getElementById('milestone-content');
+            const milestonePlaceholder = document.getElementById('milestone-placeholder');
+            const milestoneProjectName = document.getElementById('milestone-project-name');
+            const milestonePic = document.getElementById('milestone-pic');
+            const milestoneBudget = document.getElementById('milestone-budget');
+            const milestoneMission = document.getElementById('milestone-mission');
+            const milestoneVision = document.getElementById('milestone-vision');
+            const milestoneTableBody = document.getElementById('milestone-table-body');
+
+            projectSelector.addEventListener('change', function() {
+                const selectedProject = this.value;
+                
+                if (selectedProject && milestonesData[selectedProject]) {
+                    const milestone = milestonesData[selectedProject];
+                    
+                    // Show content, hide placeholder
+                    milestoneContent.classList.remove('hidden');
+                    milestonePlaceholder.classList.remove('hidden');
+                    milestonePlaceholder.classList.add('hidden');
+                    
+                    // Update header info
+                    milestoneProjectName.textContent = milestone.name;
+                    milestonePic.textContent = milestone.pic;
+                    milestoneBudget.textContent = milestone.budget;
+                    milestoneMission.textContent = milestone.mission;
+                    milestoneVision.textContent = milestone.vision;
+                    
+                    // Render table rows
+                    milestoneTableBody.innerHTML = '';
+                    milestone.phases.forEach((phase, index) => {
+                        const row = document.createElement('tr');
+                        row.className = index % 2 === 0 ? 'bg-white hover:bg-gray-50' : 'bg-gray-50 hover:bg-gray-100';
+                        
+                        // Create deliverables list
+                        const deliverablesHTML = phase.deliverables.map(d => 
+                            `<div class="flex items-start mb-1">
+                                <span class="text-green-600 mr-2">✓</span>
+                                <span>${d}</span>
+                            </div>`
+                        ).join('');
+                        
+                        row.innerHTML = `
+                            <td class="border border-gray-300 px-4 py-3 text-center font-bold text-brand-gold">${index + 1}</td>
+                            <td class="border border-gray-300 px-4 py-3 font-semibold">${phase.title}</td>
+                            <td class="border border-gray-300 px-4 py-3 text-sm">${deliverablesHTML}</td>
+                            <td class="border border-gray-300 px-4 py-3 text-sm text-gray-700">${phase.sources}</td>
+                            <td class="border border-gray-300 px-4 py-3 text-center">${phase.timeline}</td>
+                            <td class="border border-gray-300 px-4 py-3 text-center font-semibold text-green-600">${phase.budget}</td>
+                            <td class="border border-gray-300 px-4 py-3 text-center font-semibold ${phase.actualExpense !== '-' ? 'text-blue-600' : 'text-gray-400'}">${phase.actualExpense}</td>
+                        `;
+                        
+                        milestoneTableBody.appendChild(row);
+                    });
+                } else {
+                    // Hide content, show placeholder
+                    milestoneContent.classList.add('hidden');
+                    milestonePlaceholder.classList.remove('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
