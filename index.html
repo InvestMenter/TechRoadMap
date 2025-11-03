@@ -2,7 +2,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Technology Initiative Roadmap (2025-2028)</title>
+    <title>Technology Initiative Roadmap (2024-2028)</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -53,7 +53,7 @@
         <section id="summary" class="mb-20">
             <div class="text-center max-w-4xl mx-auto">
                 <h1 class="text-4xl md:text-5xl font-headline font-bold mb-4">Executive Summary</h1>
-                <p class="text-lg text-gray-600">This dashboard outlines our comprehensive technology roadmap for 2025-2028. The plan is designed to enhance operational efficiency, create new revenue streams, and establish a significant competitive advantage through strategic initiatives in CRM, Investor Services, and Automation. Explore the sections below to understand our vision, timeline, project goals, and resource allocation.</p>
+                <p class="text-lg text-gray-600">This dashboard outlines our comprehensive technology roadmap for 2024-2028. The plan is designed to enhance operational efficiency, create new revenue streams, and establish a significant competitive advantage through strategic initiatives in CRM, Investor Services, and Automation. Explore the sections below to understand our vision, timeline, project goals, and resource allocation.</p>
             </div>
             <div class="mt-12 p-8 bg-white rounded-lg shadow-xl">
                 <h2 class="text-2xl font-bold font-headline text-center mb-6">Mission & Vision of the Tech Team</h2>
@@ -72,7 +72,43 @@
 
         <section id="roadmap" class="mb-20">
             <h2 class="text-4xl font-headline font-bold text-center mb-4">Project Roadmap</h2>
-            <p class="text-center text-gray-600 max-w-3xl mx-auto mb-10">A detailed timeline of all major initiatives from 2025 to 2028. Hover over any project bar to highlight its details in the Project Hub below.</p>
+            <p class="text-center text-gray-600 max-w-3xl mx-auto mb-6">A detailed timeline of all major initiatives from 2024 to 2028. Hover over any project bar to highlight its details in the Project Hub below.</p>
+            
+            <!-- Color Legend -->
+            <div class="bg-white rounded-lg shadow-md p-6 max-w-4xl mx-auto mb-8">
+                <h3 class="text-lg font-bold font-headline mb-4 text-center">Color Legend</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 bg-gray-400 rounded flex-shrink-0"></div>
+                        <div>
+                            <div class="font-semibold text-sm">Completed</div>
+                            <div class="text-xs text-gray-600">Projects already finished</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 bg-green-500 rounded flex-shrink-0"></div>
+                        <div>
+                            <div class="font-semibold text-sm">2025 Active</div>
+                            <div class="text-xs text-gray-600">Current year projects</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 bg-blue-500 rounded flex-shrink-0"></div>
+                        <div>
+                            <div class="font-semibold text-sm">2026 Q1 Strategic</div>
+                            <div class="text-xs text-gray-600">Near-term initiatives</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 bg-purple-500 rounded flex-shrink-0"></div>
+                        <div>
+                            <div class="font-semibold text-sm">Multi-Phase</div>
+                            <div class="text-xs text-gray-600">Long-term strategic projects</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
             <div id="gantt-chart-container" class="bg-white p-6 rounded-lg shadow-xl overflow-x-auto">
             </div>
         </section>
@@ -82,6 +118,7 @@
             <p class="text-center text-gray-600 max-w-3xl mx-auto mb-8">Here you can find detailed information on each project. Use the filters to narrow down the initiatives by their target completion year or current status.</p>
             <div class="flex justify-center flex-wrap gap-2 mb-8" id="project-filters">
                 <button data-filter="all" class="filter-btn bg-brand-gold text-white px-4 py-2 rounded-md transition-colors">All</button>
+                <button data-filter="2024" class="filter-btn bg-white text-gray-700 px-4 py-2 rounded-md border hover:bg-gray-100 transition-colors">2024</button>
                 <button data-filter="2025" class="filter-btn bg-white text-gray-700 px-4 py-2 rounded-md border hover:bg-gray-100 transition-colors">2025</button>
                 <button data-filter="2026" class="filter-btn bg-white text-gray-700 px-4 py-2 rounded-md border hover:bg-gray-100 transition-colors">2026</button>
                 <button data-filter="2027" class="filter-btn bg-white text-gray-700 px-4 py-2 rounded-md border hover:bg-gray-100 transition-colors">2027</button>
@@ -113,6 +150,8 @@
                         <option value="corp-workflows">Corporate Service Workflows</option>
                         <option value="airbnb-tool">Airbnb Backend Tool</option>
                         <option value="develop-crm">Develop own CRM</option>
+                        <option value="ceo-dashboard">Advanced CEO Management Dashboard</option>
+                        <option value="attendance-system">Advanced Attendance System for Journey Events</option>
                     </select>
                 </div>
                 
@@ -356,7 +395,7 @@
             'vector-db': {
                 name: 'Investmenter AI - Vector Database',
                 pic: 'Joana',
-                budget: '15,000 AED',
+                budget: 'TBD',
                 mission: 'To build an intelligent knowledge repository that makes all company information instantly searchable and accessible through AI-powered search capabilities.',
                 vision: 'To create the central brain of our technology ecosystem, enabling instant access to insights and becoming the foundation for all AI-driven features across our platforms.',
                 phases: [
@@ -365,7 +404,7 @@
                         deliverables: ['Define AI architecture and data structure', 'Research best vector database solutions', 'Create data schema and taxonomy', 'Document AI capabilities and limitations'],
                         sources: 'Claude, Gemini, Notion, Technical Documentation',
                         timeline: 'Sep 2025',
-                        budget: '3,000 AED',
+                        budget: 'TBD',
                         actualExpense: '-'
                     },
                     {
@@ -373,7 +412,7 @@
                         deliverables: ['Set up vector database infrastructure', 'Integrate Notion as data source', 'Build data ingestion pipeline', 'Implement search algorithms'],
                         sources: 'Notion API, Vector DB (Pinecone/Weaviate), Claude, Python',
                         timeline: 'Sep-Oct 2025',
-                        budget: '8,000 AED',
+                        budget: 'TBD',
                         actualExpense: '-'
                     },
                     {
@@ -381,7 +420,7 @@
                         deliverables: ['Test search accuracy and speed', 'Optimize query performance', 'User acceptance testing', 'Documentation and training materials'],
                         sources: 'Testing Framework, Claude, User Feedback Tools',
                         timeline: 'Oct 2025',
-                        budget: '4,000 AED',
+                        budget: 'TBD',
                         actualExpense: '-'
                     }
                 ]
@@ -438,7 +477,7 @@
             'ai-in-superapp': {
                 name: 'Investmenter AI in Superapp',
                 pic: 'Shahmir',
-                budget: '25,000 AED',
+                budget: 'TBD',
                 mission: 'To integrate cutting-edge AI capabilities into the Superapp, providing investors with intelligent search, personalized recommendations, and contextual insights.',
                 vision: 'To transform the Superapp into an intelligent assistant that understands investor needs and proactively delivers relevant information and insights.',
                 phases: [
@@ -447,7 +486,7 @@
                         deliverables: ['Define AI features for Superapp', 'Map AI capabilities to user needs', 'Design integration architecture', 'Integrate vector database with Superapp', 'Build intelligent search interface', 'Implement AI-powered recommendations'],
                         sources: 'TBD, Consultation and Freelancing support (Third party)',
                         timeline: 'Jan 2026 - Mar 2026',
-                        budget: '25,000 AED',
+                        budget: 'TBD',
                         actualExpense: '-'
                     }
                 ]
@@ -455,7 +494,7 @@
             'hr-tool': {
                 name: 'HR Tool App',
                 pic: 'John',
-                budget: '30,000 AED',
+                budget: 'TBD',
                 mission: 'To digitize and streamline the entire employee lifecycle, from hiring to offboarding, creating a centralized HR management system.',
                 vision: 'To build a comprehensive HR platform that reduces administrative burden by 80% and provides real-time insights into workforce management.',
                 phases: [
@@ -464,7 +503,7 @@
                         deliverables: ['Interview HR team for requirements', 'Map employee lifecycle processes', 'Define system features and modules', 'Create wireframes and mockups', 'Build onboarding module', 'Develop employee database', 'Create leave management system', 'Build offboarding workflows'],
                         sources: 'Vercel, gemini, Chat GPT, black Box. Monggo DB',
                         timeline: 'Oct 2025 - Dec 2025',
-                        budget: '30,000 AED',
+                        budget: 'TBD',
                         actualExpense: '-'
                     },
                     {
@@ -480,7 +519,7 @@
             'move-crm': {
                 name: 'Move Corporate Service to CRM',
                 pic: 'Shahmir',
-                budget: '97 USD',
+                budget: 'TBD',
                 mission: 'To successfully migrate all Corporate Service data to a modern CRM system with zero data loss and minimal business disruption.',
                 vision: 'To establish a solid CRM foundation that enables scalable growth and provides 360-degree visibility into all corporate service operations.',
                 phases: [
@@ -489,7 +528,7 @@
                         deliverables: ['Audit current data sources', 'Map data fields to CRM structure', 'Clean and standardize data', 'Resolve duplicates and conflicts', 'Execute data migration', 'Verify 100% data integrity', 'Test CRM workflows', 'User acceptance testing'],
                         sources: 'GHL',
                         timeline: 'Jan 2026 - Feb 2026',
-                        budget: '97 USD',
+                        budget: 'TBD',
                         actualExpense: '-'
                     }
                 ]
@@ -505,7 +544,7 @@
                         title: 'Completed',
                         deliverables: ['Built commission calculation engine', 'Created user-friendly interface', 'Integrated with sales data', 'Deployed and trained sales team'],
                         sources: 'Internal Development, Excel Formulas, Web Technologies',
-                        timeline: 'Completed',
+                        timeline: 'May 1-31, 2024',
                         budget: '0 AED',
                         actualExpense: '0 AED'
                     }
@@ -522,7 +561,7 @@
                         title: 'Completed',
                         deliverables: ['Built UTM parameter generator', 'Created link management interface', 'Integrated with analytics tools', 'Trained marketing team'],
                         sources: 'Internal Development, Web Technologies, Google Analytics',
-                        timeline: 'Completed',
+                        timeline: 'May 1-15, 2024',
                         budget: '0 AED',
                         actualExpense: '0 AED'
                     }
@@ -531,7 +570,7 @@
             'whatsapp-blocks': {
                 name: 'Database Whatsapp Text Blocks (Notion)',
                 pic: 'John',
-                budget: '10,000 AED',
+                budget: '0',
                 mission: 'To create a centralized library of pre-approved communication templates that ensure consistent, compliant, and efficient client messaging.',
                 vision: 'To reduce message composition time by 70% while maintaining professional quality and regulatory compliance across all client communications.',
                 phases: [
@@ -540,15 +579,15 @@
                         deliverables: ['Compiled frequently used messages', 'Created templates for common scenarios', 'Got legal/compliance approval', 'Built searchable text block database', 'Integrated with CRM platform', 'Deployed and trained sales team'],
                         sources: 'WhatsApp History, Team Input, Legal Review, Notion Database',
                         timeline: 'Completed',
-                        budget: '10,000 AED',
-                        actualExpense: '10,000 AED'
+                        budget: '0',
+                        actualExpense: '0'
                     }
                 ]
             },
             'crm-steroids': {
                 name: 'CRM fully on Steroids',
                 pic: 'Shahmir',
-                budget: '60,000 AED',
+                budget: 'TBD',
                 mission: 'To transform our CRM into a powerful automation engine that handles 80% of routine sales tasks automatically while providing deep analytical insights.',
                 vision: 'To create a CRM system that not only manages customer data but actively drives sales success through intelligent automation and predictive analytics.',
                 phases: [
@@ -557,7 +596,7 @@
                         deliverables: ['Audit current CRM capabilities', 'Identify automation opportunities', 'Design advanced workflows', 'Create reporting requirements', 'Build automated sales workflows', 'Create intelligent lead scoring'],
                         sources: 'Close, database Mongo DB (Third Party)',
                         timeline: 'Nov 2025 - Dec 2025',
-                        budget: '60,000 AED',
+                        budget: 'TBD',
                         actualExpense: '-'
                     },
                     {
@@ -573,7 +612,7 @@
             'corp-workflows': {
                 name: 'Corporate Service Workflows',
                 pic: 'Shahmir',
-                budget: '45,000 AED',
+                budget: 'TBD',
                 mission: 'To digitize and automate all corporate service processes, reducing manual work by 90% and improving service delivery speed and accuracy.',
                 vision: 'To build the most efficient corporate services operation in the industry, where technology handles routine tasks and humans focus on high-value client relationships.',
                 phases: [
@@ -582,7 +621,7 @@
                         deliverables: ['Map all corporate service processes', 'Identify pain points and bottlenecks', 'Design automated workflows', 'Define success metrics', 'Build client onboarding automation', 'Create document generation system', 'Implement approval workflows', 'Develop tracking and monitoring'],
                         sources: 'GHL',
                         timeline: 'Jan 2026 - Feb 2026',
-                        budget: '45,000 AED',
+                        budget: 'TBD',
                         actualExpense: '-'
                     }
                 ]
@@ -590,7 +629,7 @@
             'airbnb-tool': {
                 name: 'Airbnb Backend Tool',
                 pic: 'Shahmir',
-                budget: '180,000 AED (2026-2028)',
+                budget: 'TBD',
                 mission: 'To build a comprehensive property management system that automates all aspects of short-term rental operations at scale.',
                 vision: 'To become the backbone of a 400+ property operation, enabling profitable scaling while maintaining 5-star guest experiences through intelligent automation.',
                 phases: [
@@ -599,7 +638,7 @@
                         deliverables: ['Build core booking system', 'Automate guest communication', 'Create scheduling system', 'Implement payment processing', 'Develop cleaning coordination'],
                         sources: 'TBD, Consultation and Freelancing support (Third party)',
                         timeline: 'Apr 2026 - Jun 2026',
-                        budget: '60,000 AED',
+                        budget: 'TBD',
                         actualExpense: '-'
                     },
                     {
@@ -607,7 +646,7 @@
                         deliverables: ['Optimize performance for scale', 'Add advanced analytics', 'Implement dynamic pricing', 'Build maintenance tracking', 'Create owner dashboard'],
                         sources: 'AWS/Cloud Infrastructure, Analytics Tools, Pricing API, Dashboard Framework',
                         timeline: 'Jan 2027 - Mar 2027',
-                        budget: '60,000 AED',
+                        budget: 'TBD',
                         actualExpense: '-'
                     },
                     {
@@ -615,7 +654,7 @@
                         deliverables: ['Enterprise-level infrastructure', 'Advanced automation features', 'Multi-property management', 'Financial reporting suite', 'Mobile app development'],
                         sources: 'Enterprise Infrastructure, React Native, Advanced Analytics, Financial APIs',
                         timeline: 'Jan 2028 - Mar 2028',
-                        budget: '60,000 AED',
+                        budget: 'TBD',
                         actualExpense: '-'
                     }
                 ]
@@ -623,7 +662,7 @@
             'develop-crm': {
                 name: 'Develop own CRM',
                 pic: 'Shahmir',
-                budget: '150,000 AED',
+                budget: 'TBD',
                 mission: 'To build a proprietary CRM system tailored to our specific business needs, reducing dependency on third-party tools and licensing costs.',
                 vision: 'To create a best-in-class CRM that becomes our competitive advantage, offering unique features that perfectly match our business processes and can be integrated seamlessly with all our other systems.',
                 phases: [
@@ -632,7 +671,73 @@
                         deliverables: ['Define CRM requirements and scope', 'Design system architecture', 'Select technology stack', 'Create technical specifications', 'Build contact management', 'Develop deal pipeline', 'Create activity tracking', 'Implement email integration', 'Build reporting engine'],
                         sources: 'TBD',
                         timeline: 'Oct 2026 - Dec 2026',
-                        budget: '150,000 AED',
+                        budget: 'TBD AED',
+                        actualExpense: '-'
+                    }
+                ]
+            },
+            'ceo-dashboard': {
+                name: 'Advanced CEO Management Dashboard',
+                pic: 'Joana',
+                budget: '0',
+                mission: 'To create a comprehensive executive dashboard that provides real-time visibility into all critical business metrics, enabling data-driven strategic decisions.',
+                vision: 'To empower senior leadership with instant access to key performance indicators, financial insights, and strategic project status through an intuitive and powerful dashboard interface.',
+                phases: [
+                    {
+                        title: 'Requirements & Design',
+                        deliverables: ['Interview CEO and leadership team', 'Define key metrics and KPIs', 'Design dashboard wireframes', 'Create data source mapping', 'Establish reporting requirements'],
+                        sources: 'PowerBI, Excel, CRM Data, Financial Systems',
+                        timeline: 'Nov 10-12, 2025',
+                        budget: '0',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Development & Integration',
+                        deliverables: ['Build dashboard infrastructure', 'Integrate data sources', 'Create visualization components', 'Implement real-time data feeds', 'Build custom reports and alerts'],
+                        sources: 'PowerBI, API Integrations, Database Connections',
+                        timeline: 'Nov 13-18, 2025',
+                        budget: '0',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Testing & Deployment',
+                        deliverables: ['User acceptance testing', 'Performance optimization', 'Training session for executives', 'Documentation creation', 'Go-live and support'],
+                        sources: 'Testing Framework, Training Materials',
+                        timeline: 'Nov 19-22, 2025',
+                        budget: '0',
+                        actualExpense: '-'
+                    }
+                ]
+            },
+            'attendance-system': {
+                name: 'Advanced Attendance System for Journey Events',
+                pic: 'Joana',
+                budget: '0',
+                mission: 'To digitize and automate the entire event attendance process, from registration to post-event analytics, ensuring accurate tracking and seamless attendee experience.',
+                vision: 'To create a world-class event management system that eliminates manual check-ins, provides real-time attendance insights, and integrates seamlessly with our CRM for comprehensive lead tracking.',
+                phases: [
+                    {
+                        title: 'System Design & Setup',
+                        deliverables: ['Define attendance tracking requirements', 'Design badge scanning system', 'Plan CRM integration architecture', 'Create attendee registration flow', 'Set up hardware requirements'],
+                        sources: 'Badge Scanning Hardware, CRM Integration APIs, Event Management Software',
+                        timeline: 'Nov 10-11, 2025',
+                        budget: '0',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Development & Integration',
+                        deliverables: ['Build badge scanning application', 'Integrate with CRM system', 'Create real-time dashboard', 'Develop attendee check-in interface', 'Build reporting and analytics module'],
+                        sources: 'Mobile App Development, Close CRM API, Analytics Platform',
+                        timeline: 'Nov 12-14, 2025',
+                        budget: '0',
+                        actualExpense: '-'
+                    },
+                    {
+                        title: 'Testing & Deployment',
+                        deliverables: ['End-to-end system testing', 'Train event staff', 'Conduct mock event trial', 'Create operational procedures', 'Deploy for Journey Events'],
+                        sources: 'Testing Environment, Training Materials, Event Operations',
+                        timeline: 'Nov 15, 2025',
+                        budget: '0',
                         actualExpense: '-'
                     }
                 ]
@@ -650,12 +755,12 @@
             { id: 8, title: 'HR Tool App', year: '2025', manpower: '0.5 - 1 Pod', pic: 'John', goals: 'Streamline the entire employee lifecycle from onboarding to offboarding, centralizing all HR data and processes.', start_year: 2025, start_q: 4, end_year: 2025, end_q: 4, color: 'bg-green-500' },
             // Move Corp Service to CRM - Q1 2026 - PIC: Shahmir - BLUE
             { id: 12, title: 'Move Corporate Service to CRM', year: '2026', manpower: '1 Specialist Team', pic: 'Shahmir', goals: 'Successfully migrate all historical and active data to a proper CRM with 100% data integrity.', start_year: 2026, start_q: 1, end_year: 2026, end_q: 1, color: 'bg-blue-500' },
-            // Commission Calculator - Completed - PIC: Project Management - GRAY
-            { id: 9, title: 'Commission Calculator', year: 'completed', manpower: 'Platform Pod', pic: 'Project Management', goals: 'Automated commission calculation tool for sales team.', start_year: 2025, start_q: 1, end_year: 2025, end_q: 1, color: 'bg-gray-400' },
-            // Link Builder - Completed - PIC: Project Management - GRAY
-            { id: 10, title: 'Link Builder', year: 'completed', manpower: 'Platform Pod', pic: 'Project Management', goals: 'UTM link builder tool for marketing campaign tracking.', start_year: 2025, start_q: 1, end_year: 2025, end_q: 1, color: 'bg-gray-400' },
+            // Commission Calculator - Completed May 2024 - PIC: Joana - GRAY
+            { id: 9, title: 'Commission Calculator', year: 'completed', manpower: 'Platform Pod', pic: 'Joana', goals: 'Automated commission calculation tool for sales team.', start_year: 2024, start_q: 2, end_year: 2024, end_q: 2, color: 'bg-gray-400' },
+            // Link Builder - Completed May 2024 - PIC: Joana - GRAY
+            { id: 10, title: 'Link Builder', year: 'completed', manpower: 'Platform Pod', pic: 'Joana', goals: 'UTM link builder tool for marketing campaign tracking.', start_year: 2024, start_q: 2, end_year: 2024, end_q: 2, color: 'bg-gray-400' },
             // DB Whatsapp Text Blocks - Completed - PIC: John - GRAY
-            { id: 11, title: 'Database Whatsapp Text Blocks (Notion)', year: 'completed', manpower: 'Platform Pod', pic: 'John', goals: 'Create a library of pre-approved text blocks integrated into the CRM for efficient client communication.', start_year: 2025, start_q: 2, end_year: 2025, end_q: 2, color: 'bg-gray-400' },
+            { id: 11, title: 'Database Whatsapp Text Blocks (Notion)', year: 'completed', manpower: 'Platform Pod', pic: 'John', goals: 'Create a library of pre-approved text blocks integrated into the CRM for efficient client communication.', start_year: 2025, start_q: 3, end_year: 2025, end_q: 3, color: 'bg-gray-400' },
             // CRM fully on Steroids - Q4 2025 (Trial Jan 2026) - PIC: Shahmir - PURPLE
             { id: 4, title: 'CRM fully on Steroids', year: '2025', manpower: '1 Pod', pic: 'Shahmir', goals: 'Centralize client data, automate 80% of sales workflows, and provide comprehensive reporting dashboards.', start_year: 2025, start_q: 4, end_year: 2026, end_q: 1, color: 'bg-purple-500' },
             // Corp Service Workflows - Q1 2026 - PIC: Shahmir - PURPLE
@@ -663,7 +768,11 @@
             // Airbnb Backend Tool - Q2 2026 (50 apartments), Q1 2027 (200), Q1 2028 (400) - PIC: Shahmir - PURPLE
             { id: 5, title: 'Airbnb Backend Tool', year: '2026', manpower: '1 Pod (scaling)', pic: 'Shahmir', goals: 'Automate booking and communication for 50 apartments (Apr-Jun 2026), scaling to 200 (Jan-Mar 2027) and 400 (Jan-Mar 2028).', start_year: 2026, start_q: 2, end_year: 2028, end_q: 1, color: 'bg-purple-500' },
             // Develop own CRM - Q4 2026 - PIC: Shahmir - PURPLE
-            { id: 6, title: 'Develop own CRM', year: '2026', manpower: '1.5 - 2 Pods', pic: 'Shahmir', goals: 'Build a proprietary CRM to reduce licensing costs, own our tech stack, and enable deeper future integrations.', start_year: 2026, start_q: 4, end_year: 2026, end_q: 4, color: 'bg-purple-500' }
+            { id: 6, title: 'Develop own CRM', year: '2026', manpower: '1.5 - 2 Pods', pic: 'Shahmir', goals: 'Build a proprietary CRM to reduce licensing costs, own our tech stack, and enable deeper future integrations.', start_year: 2026, start_q: 4, end_year: 2026, end_q: 4, color: 'bg-purple-500' },
+            // Advanced CEO Management Dashboard - Q4 2025 (Nov 18-22) - PIC: Joana - GREEN
+            { id: 13, title: 'Advanced CEO Management Dashboard', year: '2025', manpower: '0.5 Pod', pic: 'Joana', goals: 'Create a comprehensive executive dashboard providing real-time insights into key business metrics, performance indicators, and strategic initiatives for senior leadership decision-making.', start_year: 2025, start_q: 4, end_year: 2025, end_q: 4, color: 'bg-green-500' },
+            // Advanced Attendance System for Journey Events - Q4 2025 (Nov 10-15) - PIC: John - GREEN
+            { id: 14, title: 'Advanced Attendance System for Journey Events', year: '2025', manpower: '0.5 Pod', pic: 'John', goals: 'Develop an automated attendance tracking system for Journey Events with badge scanning, real-time reporting, and seamless CRM integration for enhanced event management.', start_year: 2025, start_q: 4, end_year: 2025, end_q: 4, color: 'bg-green-500' }
         ];
 
         document.addEventListener('DOMContentLoaded', () => {
@@ -699,10 +808,10 @@
             };
             
             const renderGanttChart = () => {
-                const startYear = 2025;
+                const startYear = 2024;
                 const endYear = 2028;
                 const quarters = ['Q1', 'Q2', 'Q3', 'Q4'];
-                let headerHtml = '<div class="sticky top-0 bg-white z-10 grid grid-cols-[280px_120px_repeat(16,minmax(0,1fr))] gap-px text-center font-bold text-sm border-b-2 pb-2">';
+                let headerHtml = '<div class="sticky top-0 bg-white z-10 grid grid-cols-[280px_120px_repeat(20,minmax(0,1fr))] gap-px text-center font-bold text-sm border-b-2 pb-2">';
                 headerHtml += '<div class="text-left pl-2">Project</div>';
                 headerHtml += '<div class="text-center">PIC</div>';
 
@@ -710,7 +819,7 @@
                     headerHtml += `<div class="col-span-4 border-l">${year}</div>`;
                 }
                 headerHtml += '</div>';
-                headerHtml += '<div class="grid grid-cols-[280px_120px_repeat(16,minmax(0,1fr))] gap-px text-center font-bold text-xs text-gray-500 border-b pb-1 pt-2">';
+                headerHtml += '<div class="grid grid-cols-[280px_120px_repeat(20,minmax(0,1fr))] gap-px text-center font-bold text-xs text-gray-500 border-b pb-1 pt-2">';
                 headerHtml += '<div></div>';
                 headerHtml += '<div></div>';
                 for (let year = startYear; year <= endYear; year++) {
@@ -727,6 +836,8 @@
                     projectsData.find(p => p.title === 'Investmenter AI - Vector Database'),
                     projectsData.find(p => p.title === 'Superapp for Investors'),
                     projectsData.find(p => p.title === 'HR Tool App'),
+                    projectsData.find(p => p.title === 'Advanced CEO Management Dashboard'),
+                    projectsData.find(p => p.title === 'Advanced Attendance System for Journey Events'),
                     projectsData.find(p => p.title === 'CRM fully on Steroids'),
                     projectsData.find(p => p.title === 'Investmenter AI in Superapp'),
                     projectsData.find(p => p.title === 'Move Corporate Service to CRM'),
@@ -743,7 +854,7 @@
                     const duration = (p.end_year - p.start_year) * 4 + (p.end_q - p.start_q) + 1;
 
                     projectsHtml += `
-                        <div class="gantt-row grid grid-cols-[280px_120px_repeat(16,minmax(0,1fr))] items-center text-sm py-3 border-b hover:bg-gray-50" data-project-id="${p.id}">
+                        <div class="gantt-row grid grid-cols-[280px_120px_repeat(20,minmax(0,1fr))] items-center text-sm py-3 border-b hover:bg-gray-50" data-project-id="${p.id}">
                             <div class="font-semibold text-left pl-2 pr-3 break-words leading-snug text-sm">${p.title}</div>
                             <div class="text-center text-xs font-medium text-gray-700 px-2">${p.pic}</div>
                             <div class="gantt-bar col-start-${offset} col-span-${duration} ${p.color} rounded h-6 flex items-center justify-center text-white text-xs opacity-80 hover:opacity-100"></div>
@@ -752,7 +863,7 @@
                 });
 
                 ganttContainer.innerHTML = `
-                    <div class="min-w-[1200px]">${headerHtml}<div class="relative">${projectsHtml}</div></div>
+                    <div class="min-w-[1400px]">${headerHtml}<div class="relative">${projectsHtml}</div></div>
                 `;
             };
 
